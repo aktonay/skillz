@@ -32,6 +32,8 @@ from .compress import backup_dir_for, compress_file, is_sensitive_path
 from .detect import detect_file_type, should_compress
 
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(description="Compress a natural-language file with validation and an original backup.")
     parser.add_argument("filepath", type=Path, help="path to the file to compress")
